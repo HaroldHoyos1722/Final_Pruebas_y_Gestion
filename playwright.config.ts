@@ -22,12 +22,21 @@ export default defineConfig({
     {
       name: 'chromium',
       use: {
-        channel: 'chrome',
         viewport: null,
         launchOptions: { args: ['--start-maximized'] },
         //storageState: '.auth/user.json',
       },
       //dependencies: ['setup'],
+    },
+    {
+      name: 'edge',
+      use: {
+        channel: 'msedge',
+        viewport: null,
+        launchOptions: {
+          args: ['--start-maximized'],
+        },
+      },
     },
   ],
 
