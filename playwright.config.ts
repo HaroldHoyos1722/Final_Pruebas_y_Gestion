@@ -13,7 +13,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     locale: 'es-ES',
     testIdAttribute: 'data-test',
-    headless: false,
+    headless: !!process.env.CI,
   },
 
   /* Configure projects for major browsers */
